@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    
+
+
+
+
+    <script>
+
+                   //ARRAY METHODS 
+
+
+// 1. Create an array of 10 numbers. Use the .map() method to return a new array where each number is doubled. 
+const numbers = [2,5,8,10,15,20,25,30,35,40];
+const doubledNumbers = numbers.map (num => num * 2)
+console.log ("Doubled Number:", doubledNumbers);
+
+//2. Filter out scores greater than 60
+const scores = [45, 67, 89, 34, 90, 76, 54];
+const passedScores = scores.filter ( score => score > 60);
+console.log ("scores greater than 60", passedScores);
+
+//3 Use the .reduce() method on the same scores array to calculate the total sum of scores. 
+const totalScore = scores.reduce((sum, score) => sum + score, 0);
+console.log("Total Score:", totalScore);
+
+//4. Get the first 3 fruits using .slice()
+const fruits = ['apple', 'banana', 'mango', 'orange', 'pear'];
+const firstThreeFruits = fruits.slice(0, 3);
+console.log("First 3 Fruits:", firstThreeFruits);
+
+// 5. Replace 'mango' with 'grapes' using .splice()
+fruits.splice(2, 1, 'grapes');
+console.log("Updated Fruits:", fruits);
+
+// 6. Find first score greater than 80
+const firstHighScore = scores.find(score => score > 80);
+console.log("First score greater than 80:", firstHighScore);
+
+//7. Print each fruit in uppercase using .forEach()
+fruits.forEach(fruit => console.log(fruit.toUpperCase()));
+
+//8. Check if 'Mark' exists in the names array
+const names = ['John', 'Jane', 'Mark', 'Mary'];
+const hasMark = names.includes('Mark');
+console.log("Does 'Mark' exist?", hasMark);
+
+
+// 9. Sort numbers from smallest to largest
+const sortedNumbers = [...numbers].sort((a, b) => a - b);
+console.log("Sorted Numbers:", sortedNumbers);
+
+
+// 10. Combine two color arrays using .concat()
+const colors1 = ['red', 'blue'];
+const colors2 = ['green', 'yellow'];
+const allColors = colors1.concat(colors2);
+console.log("Combined Colors:", allColors);
+
+
+
+
+
+// JavaScript Conditions, If–Else, Switch & Ternary Operators 
+
+//1. Check if number is positive, negative, or zero
+let num = -5;
+if (num > 0) {
+  console.log("The number is positive");
+} else if (num < 0) {
+  console.log("The number is negative");
+} else {
+  console.log("The number is zero");
+}
+
+
+// 2. Check age category
+let age = 25;
+if (age < 18) {
+  console.log("You are a minor.");
+} else if (age <= 59) {
+  console.log("You are an adult.");
+} else {
+  console.log("You are a senior citizen.");
+}
+
+
+// 3. Check if number is even or odd
+let checkNum = 12;
+if (checkNum % 2 === 0) {
+  console.log("Even number");
+} else {
+  console.log("Odd number");
+}
+
+// 4. Grade based on score
+let score = 85;
+if (score >= 90) {
+  console.log("Grade: A");
+} else if (score >= 80) {
+  console.log("Grade: B");
+} else if (score >= 70) {
+  console.log("Grade: C");
+} else if (score >= 60) {
+  console.log("Grade: D");
+} else {
+  console.log("Grade: F");
+}
+
+
+// 5. Day of the week using switch
+let day = 3;
+switch (day) {
+  case 1: console.log("Monday"); break;
+  case 2: console.log("Tuesday"); break;
+  case 3: console.log("Wednesday"); break;
+  case 4: console.log("Thursday"); break;
+  case 5: console.log("Friday"); break;
+  case 6: console.log("Saturday"); break;
+  case 7: console.log("Sunday"); break;
+  default: console.log("Invalid day");
+}
+
+
+// 6. Fruit color using switch
+let fruit = "banana";
+switch (fruit.toLowerCase()) {
+  case "apple": console.log("Apple is red"); break;
+  case "banana": console.log("Banana is yellow"); break;
+  case "orange": console.log("Orange is orange"); break;
+  default: console.log("Unknown fruit");
+}
+
+
+// 7. Ternary: check big or small number
+let testNum = 8;
+console.log(testNum > 10 ? "Big number" : "Small number");
+
+// 8. Ternary: check leap year
+let year = 2024;
+let isLeap = (year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)
+  ? "Leap year"
+  : "Not a leap year";
+console.log(year, "is a", isLeap);
+
+
+// 9. ATM simulation
+let balance = 5000;
+let amount = 3000;
+if (balance >= amount) {
+  console.log("Withdrawal successful!");
+} else {
+  console.log("Insufficient funds!");
+}
+
+
+// 10. Traffic light simulation
+let light = "red";
+switch (light.toLowerCase()) {
+  case "red": console.log("Stop"); break;
+  case "yellow": console.log("Get ready"); break;
+  case "green": console.log("Go"); break;
+  default: console.log("Invalid color");
+}
+
+
+    </script>
+</body>
+</html>
